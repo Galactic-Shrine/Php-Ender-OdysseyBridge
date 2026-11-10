@@ -1,0 +1,16 @@
+{
+  "name": "ender/odyssey-bridge",
+  "description": "Optional Ender adapter for the standalone Odyssey Template Engine.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/template": "^0.1",
+    "galactic-shrine/odyssey": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\OdysseyBridge\\": ""
+    }
+  }
+}
